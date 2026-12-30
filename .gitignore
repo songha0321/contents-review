@@ -1,0 +1,17 @@
+# 공개 레포: 지원자 개인정보(성적, 지원서 원문)가 있는 폴더와 파일은 올리지 않는다
+/data/
+/output/
+*.xlsx
+*.csv
+*.tsv
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+# 지원자 링크나 지원자 번호별 판정이 들어 있는 스크립트
+/scripts/build_columns.py
+/scripts/source_manual.py
+/scripts/fill_numbers.py
+/scripts/ko_coding.py
+/scripts/sample_coding.py
+/scripts/area_columns.py
